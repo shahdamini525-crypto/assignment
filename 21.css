@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 900px;
+    margin: 30px auto;
+    display: flex;
+    border: 3px solid #1a237e;
+}
+
+
+.login-box {
+    width: 40%;
+    padding: 20px;
+    border-right: 2px solid #ccc;
+}
+
+.logo {
+    width: 80px;
+}
+
+.login-box h3 {
+    font-size: 16px;
+}
+
+.login-box h2 {
+    margin-top: 20px;
+}
+
+.login-box label {
+    display: block;
+    margin-top: 15px;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.login-box button {
+    margin-top: 20px;
+    width: 95%;
+    padding: 10px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+
+.forgot {
+    color: blue;
+    margin-top: 10px;
+}
+
+
+.info-box {
+    width: 60%;
+    padding: 30px;
+    text-align: center;
+}
+
+.info-box h1 {
+    font-size: 28px;
+}
+
+.info-box h2 {
+    color: blue;
+}
+
+.highlight {
+    margin: 20px auto;
+    padding: 15px;
+    border: 3px solid red;
+    color: blue;
+    font-size: 26px;
+    font-weight: bold;
+    width: 80%;
+    border-radius: 15px;
+}
+
+.easy {
+    color: red;
+    font-size: 20px;
+}
+
+.credit {
+    text-align: right;
+    color: blue;
+    margin-top: 40px;
+}

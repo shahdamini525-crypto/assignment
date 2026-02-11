@@ -1,0 +1,48 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  
+  }
+  row
+  {
+    display: flex;
+  }
+  .header{
+    padding:10px;
+    text-align: center;
+    background-color: blueviolet;
+  }
+.menu{
+  background: gray;
+  padding: 20px;
+}
+
+.leftside{
+  text-align: underline;
+  width: 30%;
+  background: red;
+  padding: 100px;
+  float: left;
+}
+.contact{
+  text-align: underline;
+  padding: 100px;
+  width: 40%;
+  background-color: blue;
+  float: left;
+}
+.rightside{
+  text-align: underline;
+  padding: 100px ;
+  width: 30%;
+  background-color: purple;
+  float: left;
+}
+.footer{
+  text-align: underline;
+  padding: 20px;
+  clear: both;
+  background-color:gray;
+}

@@ -1,0 +1,63 @@
+body{
+  margin: 0;
+  padding: 40px;
+  font-family: Georgia, serif;
+  background: #fff;
+}
+
+.container{
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+
+  align-items: stretch;
+}
+
+.box{
+  width: 520px;
+  height: 560px;           
+  border: 2px solid #000;
+  padding: 25px 30px;
+  background: #fff;
+
+  overflow: auto;
+}
+
+.box h2{
+  font-size: 28px;
+  margin: 0 0 15px;
+}
+
+.center{
+  text-align: center;
+  font-size: 24px;
+}
+
+.main-ul{
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.main-ul ul{
+  list-style-type: circle;
+  margin-top: 8px;
+  margin-left: 25px;
+}
+
+.roman{
+  list-style-type: upper-roman;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.alpha{
+  list-style-type: upper-alpha;
+  margin-left: 25px;
+  margin-top: 6px;
+}
+
+.roman-small{
+  list-style-type: lower-roman;
+  margin-left: 25px;
+  margin-top: 6px;
+}

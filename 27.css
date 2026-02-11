@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.invoice {
+    background-color: #fff;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    border-top: 6px solid #e85c2a;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    background-color: #ccc;
+    text-align: center;
+    line-height: 60px;
+    margin-bottom: 5px;
+}
+
+.invoice-title {
+    text-align: right;
+}
+
+.address {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #e85c2a;
+    color: #fff;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+}
+
+.total {
+    width: 40%;
+    margin-left: auto;
+    margin-top: 20px;
+}
+
+.total table td {
+    text-align: right;
+}
+
+.balance {
+    background-color: #f6d4cc;
+    font-weight: bold;
+}

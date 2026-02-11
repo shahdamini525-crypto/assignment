@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: yellow;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-size: 22px;
+    color: purple;
+    padding: 10px 20px;
+}
+
+
+.navbar a.active {
+    background-color: blue;
+    color: white;
+}
+
+
+.divider {
+    font-size: 22px;
+    color: black;
+    margin: 0 5px;
+}
